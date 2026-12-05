@@ -1,3 +1,5 @@
+> 🌐 **Idioma / Language:** **Español** | [English](README.en.md)
+
 # K551RGB-1 V2 — Controlador Linux (Rust GUI + CLI)
 
 Controlador nativo para Linux (interfaz gráfica y CLI) del teclado mecánico **Redragon K551RGB-1 V2 (Mitra)** (`320f:5000` / `0c45:5004`), con distribución **Español Latinoamericano (ISO 105 teclas)** e interfaz en español.
