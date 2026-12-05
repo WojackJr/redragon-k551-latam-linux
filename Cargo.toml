@@ -1,0 +1,18 @@
+[package]
+name = "redragon-k551"
+version = "0.1.0"
+edition = "2024"
+description = "Linux port (CLI + native GUI) for Redragon K551RGB-1 V2 Mechanical Gaming Keyboard (VID 320f:5000 / 0c45:5004)"
+license = "MIT"
+
+[profile.release]
+strip = true
+lto = "thin"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+eframe = "0.31"
+hidapi = "2.6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

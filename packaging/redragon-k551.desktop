@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=K551RGB-1 V2 (Español LatAm)
+GenericName=Configurador de Teclado RGB
+Comment=Controlador nativo Linux para teclado K551RGB-1 V2 (Español Latinoamérica)
+Exec=redragon-k551
+Icon=redragon-k551
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+StartupWMClass=redragon-k551
+Keywords=keyboard;rgb;teclado;gaming;k551;
