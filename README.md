@@ -4,6 +4,16 @@
 
 Controlador nativo para Linux (interfaz gráfica y CLI) del teclado mecánico **Redragon K551RGB-1 V2 (Mitra)** (`320f:5000` / `0c45:5004`), con distribución **Español Latinoamericano (ISO 105 teclas)** e interfaz en español.
 
+## Capturas
+
+![Vista principal conectada — Modo 1: Seguir la corriente](docs/screenshots/main-live.png)
+
+*Vista principal con teclado conectado vía USB HID (`320f:5000`), distribución ISO LatAm de 105 teclas y vista previa animada en tiempo real.*
+
+![Pintor RGB por tecla — Modo 20: Coastal](docs/screenshots/coastal-per-key.png)
+
+*Pintor RGB por tecla (**Modo 20 — Coastal**) con preajuste `FPS` cargado y modo simulación (`--mock`) sin hardware.*
+
 ## Características
 - **Protocolo USB HID nativo** sobre `hidraw` (`usage_page = 0xFF1C`, `usage = 0x0092`, paquetes de 64 bytes Report ID `0x04` con checksum de 16 bits).
 - **Interfaz gráfica (`eframe` / `egui`)**:

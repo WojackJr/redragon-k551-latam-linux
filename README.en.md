@@ -4,6 +4,16 @@
 
 Native Linux controller (GUI and CLI) for the **Redragon K551RGB-1 V2 (Mitra)** mechanical keyboard (`320f:5000` / `0c45:5004`), featuring a **Latin American Spanish (ISO 105-key)** layout and a Spanish-language UI.
 
+## Screenshots
+
+![Main live view — Mode 1: Go with the stream](docs/screenshots/main-live.png)
+
+*Main window connected via USB HID (`320f:5000`), showing the Latin American ISO 105-key layout and real-time animated preview.*
+
+![Per-key RGB painter — Mode 20: Coastal](docs/screenshots/coastal-per-key.png)
+
+*Per-key RGB painter (**Mode 20 — Coastal**) with the `FPS` preset loaded in hardware-free simulation mode (`--mock`).*
+
 ## Features
 - **Native USB HID protocol** over `hidraw` (`usage_page = 0xFF1C`, `usage = 0x0092`, 64-byte Report ID `0x04` packets with 16-bit checksum).
 - **Graphical User Interface (`eframe` / `egui`)**:
